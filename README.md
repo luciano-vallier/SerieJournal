@@ -1,4 +1,4 @@
-# 🎬 DIÁRIO DE SÉRIES (FASE 2) - DOCUMENTAÇÃO DO PROJETO
+# 🎬 DIÁRIO DE SÉRIES (Projeto Fase 2 - Des. Frontend - PUCRS)
 
 ---
 
@@ -6,13 +6,13 @@
 
 * **Nome:** Luciano Vallier
 * **Disciplina:** Desenvolvimento de Sistemas Frontend
-* **Curso:** Análise e Desenvolvimento de Sistemas
+* **Curso:** Análise e Desenvolvimento de Sistemas - PUCRS
 
 ---
 
 ## 2. DESCRIÇÃO DO PROJETO
 
-O Diário de Séries (Fase 2) é uma aplicação web desenvolvida em React, integrada a uma API REST local. O sistema realiza as operações de CRUD completo (cadastrar, listar, editar e deletar séries), utiliza roteamento de páginas com React Router Dom, interface de usuário construída com a biblioteca Material-UI (MUI) e requisições HTTP gerenciadas via Axios.
+O Diário de Séries é uma aplicação web desenvolvida em React, integrada a uma API REST local. O sistema realiza as operações de CRUD completo (cadastrar, listar, editar e deletar séries), utiliza roteamento de páginas com React Router Dom, interface de usuário construída com a biblioteca Material-UI (MUI) e requisições HTTP gerenciadas via Axios.
 
 ---
 
